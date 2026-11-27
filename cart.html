@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart - ALBERTO CLOCKS</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../CSS/cart.css">
+    <style>
+        .cart-left {
+            background-color: #1B1B1B;
+            color: #F5F1E8;
+            border: 1px solid #333;
+            border-radius: 8px;
+            padding: 25px;
+        }
+    </style>
+</head>
+
+<body>
+
+ <!-- Top Navbar -->
+    <nav class="main-navbar">
+        <div class="logo">
+            <a href="Index.html">
+                <img src="../images/logo.png" alt="Alberto Clocks Logo">
+            </a>
+        </div>
+        <ul class="nav-links">
+            <li><a href="Index.html">← BACK TO SHOP</a></li>
+        </ul>
+
+        <div class="nav-icons">
+            <a href="cart.html" class="cart-link">🛒 <span id="cart-count">0</span></a>
+        </div>
+    </nav>
+
+    <!-- Cart Main Section -->
+    <div class="content">
+        <h1 class="section-heading">Your Shopping Cart</h1>
+
+        <div class="cart-page-container">
+
+            <!-- Left Side: -->
+            <div class="cart-left">
+                <h2>Selected Watches</h2>
+                <div id="cart-items-box">
+                    <p style="color: #AAA;">No watches in cart yet.</p>
+                </div>
+            </div>
+
+            <!-- Right Side:-->
+            <div class="cart-right">
+                <h2>Order Summary & Payment</h2>
+
+                <div class="total-box">
+                    <p>Delivery Charges: <span>Free</span></p>
+                    <h3>Total Bill: <span id="grand-total">Rs 0</span></h3>
+                </div>
+
+                <!-- Customer Details -->
+                <form class="checkout-form" autocomplete="off">
+                    <label>Full Name</label>
+                    <input type="text" id="cust-name" placeholder="Enter your name" autocomplete="off">
+
+                    <label>Phone Number</label>
+                    <input type="text" id="cust-phone" placeholder="0300-1234567" autocomplete="off">
+
+                    <label>Delivery Address</label>
+                    <textarea id="cust-address" rows="3" placeholder="House #, Street, City"></textarea>
+
+                    <!-- Payment Options -->
+                    <h3>Select Payment Method</h3>
+
+                    <div class="payment-option">
+                        <input type="radio" name="payment" id="cod" value="Cash on Delivery" checked onclick="togglePayment()">
+                        <label for="cod">Cash on Delivery (COD)</label>
+                    </div>
+
+                    <div class="payment-option">
+                        <input type="radio" name="payment" id="demo-card" value="Demo Card Payment" onclick="togglePayment()">
+                        <label for="demo-card">Demo Card Payment</label>
+                    </div>
+
+                    <!-- Demo Payment Box -->
+                    <div id="card-details-box" class="demo-card-box" style="display: none;">
+                        <p class="demo-note">Demo Mode: Enter any test numbers below.</p>
+                        <input type="text" id="card-name" placeholder="Account Holder Name" autocomplete="off">
+                        <input type="text" id="card-number" placeholder="Test Number (e.g. 1111-2222-3333)" autocomplete="off">
+                        <div class="card-row">
+                            <input type="text" id="card-expiry" placeholder="Expiry (12/28)" autocomplete="off">
+                            <input type="text" id="card-cvv" placeholder="Code (123)" autocomplete="off">
+                        </div>
+                    </div>
+
+                    <button type="button" class="place-order-btn" onclick="placeOrder()">Place Order</button>
+                    <p id="order-msg"></p>
+                </form>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-bottom">
+            <p>© 2026 ALBERTO CLOCKS. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="../Javascript/cart.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,1118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ALBERTO CLOCKS</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../CSS/index.css">
+</head>
+
+<body>
+    <!-- Top Navbar -->
+    <nav class="main-navbar">
+        <label for="menu" class="menu-btn">☰</label>
+
+        <div class="logo">
+            <a href="Index.html">
+                <img src="../images/logo.png" alt="Alberto Clocks Logo">
+            </a>
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="#home" class="active">HOME</a></li>
+            <li><a href="#luxury">LUXURY</a></li>
+            <li><a href="#vintage">VINTAGE</a></li>
+            <li><a href="#couple">COUPLE</a></li>
+            <li><a href="#smart">SMART</a></li>
+            <li><a href="#sports">SPORTS</a></li>
+            <li><a href="#contact">CONTACT</a></li>
+        </ul>
+
+        <div class="nav-icons">
+            <div class="search-box">
+                <input type="search" id="watch-search" placeholder="Search watches...">
+            </div>
+            <span class="visitor-box">Visitors: <b id="visitor-count">120</b></span>
+            <a href="cart.html" class="cart-link">🛒 <span id="cart-count">0</span></a>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <input type="checkbox" id="menu">
+
+    <div class="side-menu">
+        <label for="menu" class="close">×</label>
+        <h2>ALBERTO CLOCKS</h2>
+        <hr>
+        <a href="#home">Home</a>
+        <a href="#luxury">Luxury Watches</a>
+        <a href="#vintage">Vintage Watches</a>
+        <a href="#couple">Couple Watches</a>
+        <a href="#smart">Smart Watches</a>
+        <a href="#sports">Sports Watches</a>
+        <a href="#technology">Technology</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Support</a>
+    </div>
+    <div class="overlay"></div>
+
+    <!-- Main Content -->
+    <div class="content">
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <video class="hero-video" autoplay muted loop playsinline>
+                <source src="../video/eidited.mp4" type="video/mp4">
+            </video>
+
+            <div class="hero-overlay"></div>
+
+            <div class="hero-text">
+                <p class="hero-para">ALBERTO CLASSIC</p>
+                <h1>Alberto Watches
+                    <span>Golden Edition</span>
+                </h1>
+                <p class="hero-description">
+                    Discover timeless elegance with our premium collection of Rolex, Citizen Eco-Drive, Bulova, and
+                    Michael Kors watches.
+                </p>
+                <div class="hero-button">
+                    <a href="#luxury">View Products</a>
+                    <a href="javascript:void(0)" onclick="openPriceList()">Price List</a>
+                </div>
+            </div>
+        </section>
+                            
+        <!-- Luxury Watches -->
+
+        <p id="no-watch" style="display: none; text-align: center; color: #C6A15B; font-size: 22px; margin-top: 50px;">
+            No watch found!</p>
+        <h1 class="section-heading" id="luxury">Luxury Watches</h1>
+
+        <div class="watch-container-2">
+
+            <div class="watch-card">
+                <div class="watch-image-2">
+                    <img src="https://gharyal.com/cdn/shop/collections/image_2336.png?v=1745224999" alt="Rolex Gold">
+                </div>
+                <h2>Rolex Gold</h2>
+                <p>18k gold finish automatic Swiss watch.</p>
+                <div class="buttons">
+                    <button class="price"
+                        onclick="openDetails('Rolex Gold', 'Rs 130,000', 'Automatic Swiss movement, waterproof, 5 years warranty.')">Rs
+                        130,000</button>
+                    <button class="cart" onclick="addCart('Rolex Gold')">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="watch-card">
+                <div class="watch-image-2">
+                    <img src="https://media.gq.com/photos/67bcdda36a1ad098ae781034/2:3/w_2756,h_4134,c_limit/RO_26674SG-OO-1320SG-01_Still_Life_03_4x5.jpg"
+                        alt="Royal Oak Gold">
+                </div>
+                <h2>Royal Oak Gold</h2>
+                <p>Rose gold octagonal luxury watch.</p>
+                <div class="buttons">
+                    <button class="price"
+                        onclick="openDetails('Royal Oak Gold', 'Rs 160,000', 'Rose gold steel case, sapphire glass, 5 years warranty.')">Rs
+                        160,000</button>
+                    <button class="cart" onclick="addCart('Royal Oak Gold')">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="watch-card">
+                <div class="watch-image-2">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxVfMoJVTslTENsM95LQiS5_3txfzLij2GNYX69ZL-LKZLBgX9GYLIHEM&s=10"
+                        alt="Michael Kors Gold">
+                </div>
+                <h2>Michael Kors Gold</h2>
+                <p>Gold chronograph with Roman dial.</p>
+                <div class="buttons">
+                    <button class="price"
+                        onclick="openDetails('Michael Kors Gold', 'Rs 77,000', 'Quartz chronograph, 100m water resistant, 2 years warranty.')">Rs
+                        77,000</button>
+                    <button class="cart" onclick="addCart('Michael Kors Gold')">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="watch-card">
+                <div class="watch-image-2">
+                    <img src="https://media.gqmiddleeast.com/photos/6af409445cfbaae9aff14893/master/w_1600%2Cc_limit/Milles.jpg"
+                        alt="Milles Skeleton">
+                </div>
+                <h2>Milles Skeleton</h2>
+                <p>Open-dial mechanical luxury watch.</p>
+                <div class="buttons">
+                    <button class="price"
+                        onclick="openDetails('Milles Skeleton', 'Rs 265,000', 'Skeleton mechanical movement, lightweight case, 3 years warranty.')">Rs
+                        265,000</button>
+                    <button class="cart" onclick="addCart('Milles Skeleton')">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="watch-card">
+                <div class="watch-image-2">
+                    <img src="https://img.website.xin/contents/sitefiles3602/18013526/images/7804327.jpg"
+                        alt="Bulova Leather">
+                </div>
+                <h2>Bulova Leather</h2>
+                <p>Slim gold dial with leather strap.</p>
+                <div class="buttons">
+                    <button class="price"
+                        onclick="openDetails('Bulova Leather', 'Rs 65,000', 'Precision quartz, genuine brown leather strap, 2 years warranty.')">Rs
+                        65,000</button>
+                    <button class="cart" onclick="addCart('Bulova Leather')">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="watch-card">
+                <div class="watch-image-2">
+                    <img src="https://k2luxury.ch/watches/wp-content/uploads/2026/08/5840p-01-500x500.jpeg"
+                        alt="Calatrava Classic">
+                </div>
+                <h2>Calatrava Classic</h2>
+                <p>Minimalist ivory dial dress watch.</p>
+                <div class="buttons">
+                    <button class="price"
+                        onclick="openDetails('Calatrava Classic', 'Rs 115,000', 'Manual wind mechanical watch, gold plated, 3 years warranty.')">Rs
+                        115,000</button>
+                    <button class="cart" onclick="addCart('Calatrava Classic')">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="watch-card">
+                <div class="watch-image-2">
+                    <img src="https://www.cortinawatch.com/my/wp-content/uploads/sites/2/2025/08/Breitling_Endurance-Pro-IRONMAN-70.3-World-Championship-2025-Edition_Ref.-X823101K1C1S1_Cortina-Watch.webp"
+                        alt="Breitling Pro">
+                </div>
+                <h2>Breitling Pro</h2>
+                <p>Limited edition luxury chronograph.</p>
+                <div class="buttons">
+                    <button class="price"
+                        onclick="openDetails('Breitling Pro', 'Rs 85,000', 'SuperQuartz movement, 100m waterproof, 3 years warranty.')">Rs
+                        85,000</button>
+                    <button class="cart" onclick="addCart('Breitling Pro')">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="watch-card">
+                <div class="watch-image-2">
+                    <img src="https://assets.theluxuryhut.com/2025/03/Audemars_Piguet_Royal_Oak_Offshore-Update_44071-bb2.jpg"
+                        alt="Royal Offshore">
+                </div>
+                <h2>Royal Offshore</h2>
+                <p>Heavy-duty prestige luxury watch.</p>
+                <div class="buttons">
+                    <button class="price"
+                        onclick="openDetails('Royal Offshore', 'Rs 450,000', 'Automatic caliber, ceramic bezel, 5 years warranty.')">Rs
+                        450,000</button>
+                    <button class="cart" onclick="addCart('Royal Offshore')">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="watch-card">
+                <div class="watch-image-2">
+                    <img src="https://preview.redd.it/pokemon-custom-dial-v0-jc617njzkifh1.jpg?width=1080&crop=smart&auto=webp&s=16c416ce9581dd55bf1da00db47e61bccaef5d67"
+                        alt="Custom Art Dial">
+                </div>
+                <h2>Custom Art Dial</h2>
+                <p>Hand-painted collector edition dial.</p>
+                <div class="buttons">
+                    <button class="price"
+                        onclick="openDetails('Custom Art Dial', 'Rs 145,000', 'Custom enamel artwork dial, automatic movement, 2 years warranty.')">Rs
+                        145,000</button>
+                    <button class="cart" onclick="addCart('Custom Art Dial')">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="watch-card">
+                <div class="watch-image-2">
+                    <img src="https://www.halmartins.com/wp-content/uploads/2026/09/20410-69173.png"
+                        alt="Rolex Two-Tone">
+                </div>
+                <h2>Rolex Two-Tone</h2>
+                <p>Silver and gold Jubilee steel watch.</p>
+                <div class="buttons">
+                    <button class="price"
+                        onclick="openDetails('Rolex Two-Tone', 'Rs 150,000', 'Two-tone steel and 18k gold, date display, 5 years warranty.')">Rs
+                        150,000</button>
+                    <button class="cart" onclick="addCart('Rolex Two-Tone')">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="watch-card">
+                <div class="watch-image-2">
+                    <img src="https://hodinkee-au.imgix.net/uploads/images/1776323988-b39e92cec9664d03877092bd6b1c67ee/00220fbe2498a12190d0ef0f2f6b7157?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&ch=Width%2CDPR%2CSave-Data&fit=crop&h=400&w=600"
+                        alt="Silver Classic">
+                </div>
+                <h2>Silver Classic</h2>
+                <p>Brushed stainless steel dress watch.</p>
+                <div class="buttons">
+                    <button class="price"
+                        onclick="openDetails('Silver Classic', 'Rs 45,000', 'Scratch-resistant glass, water resistant, 2 years warranty.')">Rs
+                        45,000</button>
+                    <button class="cart" onclick="addCart('Silver Classic')">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="watch-card">
+                <div class="watch-image-2">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEOrpltLFQcnfNUSaphXUQPxA7ioNfZqt_oASidmsh4A&s=10"
+                        alt="Alberto Sovereign">
+                </div>
+                <h2>Alberto Sovereign</h2>
+                <p>Signature golden bezel luxury edition.</p>
+                <div class="buttons">
+                    <button class="price"
+                        onclick="openDetails('Alberto Sovereign', 'Rs 75,000', 'Japanese automatic movement, gold finish, 3 years warranty.')">Rs
+                        75,000</button>
+                    <button class="cart" onclick="addCart('Alberto Sovereign')">Add to Cart</button>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Vintage Watches -->
+        <h1 class="section-heading" id="vintage">Vintage Watches</h1>
+
+        <div class="watch-container-2">
+
+            <div class="watch-card">
+                <div class="watch-image-2">
+                    <img src="https://img.website.xin/contents/sitefiles3602/18013526/images/7804327.jpg"
+                        alt="Bulova 1968">
+                </div>
+                <h2>Bulova 1968</h2>
+                <p>1960s retro dial with leather strap.</p>
+                <div class="buttons">
+                    <button class="price"
+                        onclick="openDetails('Bulova 1968', 'Rs 65,000', 'Vintage quartz movement, leather strap, 2 years warranty.')">Rs
+                        65,000</button>
+                    <button class="cart" onclick="addCart('Bulova 1968')">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="watch-card">
+                <div class="watch-image-2">
+                    <img src="https://k2luxury.ch/watches/wp-content/uploads/2026/08/5840p-01-500x500.jpeg"
+                        alt="Heritage 1972">
+                </div>
+                <h2>Heritage 1972</h2>
+                <p>Hand-wound vintage formal watch.</p>
+                <div class="buttons">
+                    <button class="price"
+                        onclick="openDetails('Heritage 1972', 'Rs 115,000', 'Manual wind mechanical watch, gold plated, 3 years warranty.')">Rs
+                        115,000</button>
+                    <button class="cart" onclick="addCart('Heritage 1972')">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="watch-card">
+                <div class="watch-image-2">
+                    <img src="https://www.halmartins.com/wp-content/uploads/2026/09/20410-69173.png"
+                        alt="Citizen Eco-Drive">
+                </div>
+                <h2>Citizen Eco-Drive</h2>
+                <p>Solar light-powered classic watch.</p>
+                <div class="buttons">
+                    <button class="price"
+                        onclick="openDetails('Citizen Eco-Drive', 'Rs 85,000', 'Eco-Drive light technology, no battery change needed.')">Rs
+                        85,000</button>
+                    <button class="cart" onclick="addCart('Citizen Eco-Drive')">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="watch-card">
+                <div class="watch-image-2">
+                    <img src="https://hodinkee-au.imgix.net/uploads/images/1776323988-b39e92cec9664d03877092bd6b1c67ee/00220fbe2498a12190d0ef0f2f6b7157?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&ch=Width%2CDPR%2CSave-Data&fit=crop&h=400&w=600"
+                        alt="Archive 1970">
+                </div>
+                <h2>Archive 1970</h2>
+                <p>Collector edition domed glass watch.</p>
+                <div class="buttons">
+                    <button class="price"
+                        onclick="openDetails('Archive 1970', 'Rs 55,000', 'Domed vintage crystal, steel bracelet, 2 years warranty.')">Rs
+                        55,000</button>
+                    <button class="cart" onclick="addCart('Archive 1970')">Add to Cart</button>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Couple Watches  -->
+        <h1 class="section-heading" id="couple">Couple Watches</h1>
+
+        <div class="watch-container-2">
+
+            <div class="watch-card">
+                <div class="watch-image-2">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSuOqjr_Ljxef8MBbuQR0EQlqSzF6m-8dyL3oqhJBYk2A&s"
+                        alt="Golden Couple Set">
+                </div>
+                <h2>Golden Couple Set</h2>
+                <p>Matching His & Hers golden watches.</p>
+                <div class="buttons">
+                    <button class="price"
+                        onclick="openDetails('Golden Couple Set', 'Rs 7,000', 'Set of 2 watches in gift box, quartz movement.')">Rs
+                        7,000</button>
+                    <button class="cart" onclick="addCart('Golden Couple Set')">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="watch-card">
+                <div class="watch-image-2">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLYIQxyofJQPfYzqBeX03OWLvzEOLCBEp7f761lfG2_g&s"
+                        alt="Silver Duo Pair">
+                </div>
+                <h2>Silver Duo Pair</h2>
+                <p>Elegant silver dial couple pair.</p>
+                <div class="buttons">
+                    <button class="price"
+                        onclick="openDetails('Silver Duo Pair', 'Rs 5,000', 'Stainless steel strap pair, splash resistant.')">Rs
+                        5,000</button>
+                    <button class="cart" onclick="addCart('Silver Duo Pair')">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="watch-card">
+                <div class="watch-image-2">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTx4YHGmudlr2qvy-GPYD91r50kmQnaPuTEscnOFBJT5w&s"
+                        alt="Classic Wedding Pair">
+                </div>
+                <h2>Classic Wedding Pair</h2>
+                <p>White dial formal couple watches.</p>
+                <div class="buttons">
+                    <button class="price"
+                        onclick="openDetails('Classic Wedding Pair', 'Rs 7,500', 'Ideal wedding gift set, 1 year warranty.')">Rs
+                        7,500</button>
+                    <button class="cart" onclick="addCart('Classic Wedding Pair')">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="watch-card">
+                <div class="watch-image-2">
+                    <img src="https://designyourown.pk/cdn/shop/files/Couple_Silhouette_Black_Chain_2000x2000_108eb73d-4f0e-4eae-8190-231006a6b5ae.jpg?v=1787720238&width=800"
+                        alt="Black Chain Couple">
+                </div>
+                <h2>Black Chain Couple</h2>
+                <p>Matte black steel chain couple set.</p>
+                <div class="buttons">
+                    <button class="price"
+                        onclick="openDetails('Black Chain Couple', 'Rs 10,000', 'Matte black finish, scratch-resistant glass.')">Rs
+                        10,000</button>
+                    <button class="cart" onclick="addCart('Black Chain Couple')">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="watch-card">
+                <div class="watch-image-2">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQObNdI5KsyseVO0IL1VGGDqPD5BTHtmAZn0zQbFSwsVm-0xWXBvjji3_JR&s=10"
+                        alt="Leather Couple Set">
+                </div>
+                <h2>Leather Couple Set</h2>
+                <p>Soft leather strap matching watches.</p>
+                <div class="buttons">
+                    <button class="price"
+                        onclick="openDetails('Leather Couple Set', 'Rs 4,000', 'Lightweight daily wear couple pair.')">Rs
+                        4,000</button>
+                    <button class="cart" onclick="addCart('Leather Couple Set')">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="watch-card">
+                <div class="watch-image-2">
+                    <img src="https://tomiwatches.com.pk/cdn/shop/files/InShot_20240209_002310447.jpg?v=1741228914&width=3840"
+                        alt="Tomi Couple Pair">
+                </div>
+                <h2>Tomi Couple Pair</h2>
+                <p>Two-tone silver and gold couple set.</p>
+                <div class="buttons">
+                    <button class="price"
+                        onclick="openDetails('Tomi Couple Pair', 'Rs 3,000', 'Original Tomi couple box, 1 year warranty.')">Rs
+                        3,000</button>
+                    <button class="cart" onclick="addCart('Tomi Couple Pair')">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="watch-card">
+                <div class="watch-image-2">
+                    <img src="https://ibiksa.com/cdn/shop/files/image.png_20260924224920.webp?v=1792102298"
+                        alt="Luxury Diamond Duo">
+                </div>
+                <h2>Luxury Diamond Duo</h2>
+                <p>Crystal studded luxury couple set.</p>
+                <div class="buttons">
+                    <button class="price"
+                        onclick="openDetails('Luxury Diamond Duo', 'Rs 125,000', 'Sapphire crystal, luxury velvet gift box, 3 years warranty.')">Rs
+                        125,000</button>
+                    <button class="cart" onclick="addCart('Luxury Diamond Duo')">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="watch-card">
+                <div class="watch-image-2">
+                    <img src="https://static.markaz.app/pakistan/thumbnails/products/3578-284-MZ3578200011JE-782959001-product-1.webp"
+                        alt="Royal Gold Pair">
+                </div>
+                <h2>Royal Gold Pair</h2>
+                <p>Premium gold-plated wedding pair.</p>
+                <div class="buttons">
+                    <button class="price"
+                        onclick="openDetails('Royal Gold Pair', 'Rs 55,000', 'Gold plated steel, water resistant, 2 years warranty.')">Rs
+                        55,000</button>
+                    <button class="cart" onclick="addCart('Royal Gold Pair')">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="watch-card">
+                <div class="watch-image-2">
+                    <img src="https://matrixtimepiece.in/cdn/shop/files/24.png?v=1774866418" alt="Matrix Couple Gold">
+                </div>
+                <h2>Matrix Couple Gold</h2>
+                <p>Slim golden dial anniversary pair.</p>
+                <div class="buttons">
+                    <button class="price"
+                        onclick="openDetails('Matrix Couple Gold', 'Rs 75,000', 'Japanese movement, anti-fade gold polish.')">Rs
+                        75,000</button>
+                    <button class="cart" onclick="addCart('Matrix Couple Gold')">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="watch-card">
+                <div class="watch-image-2">
+                    <img src="https://m.media-amazon.com/images/S/aplus-media-library-service-media/39b33abc-8cbd-4964-9fb8-2ff84ee21dc9.__CR0,0,970,600_PT0_SX970_V1___.jpg"
+                        alt="Rose Gold Duo">
+                </div>
+                <h2>Rose Gold Duo</h2>
+                <p>Modern rose gold mesh couple set.</p>
+                <div class="buttons">
+                    <button class="price"
+                        onclick="openDetails('Rose Gold Duo', 'Rs 20,000', 'Magnetic mesh strap, water resistant.')">Rs
+                        20,000</button>
+                    <button class="cart" onclick="addCart('Rose Gold Duo')">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="watch-card">
+                <div class="watch-image-2">
+                    <img src="https://img4.dhresource.com/webp/m/0x0/f3/albu/bw/l/21/fc3cd63c-3d08-437f-af46-c67418de72b7.jpg"
+                        alt="Geneva Couple Set">
+                </div>
+                <h2>Geneva Couple Set</h2>
+                <p>Classic Roman numeral couple watches.</p>
+                <div class="buttons">
+                    <button class="price"
+                        onclick="openDetails('Geneva Couple Set', 'Rs 12,000', 'Stainless steel chain, 1 year warranty.')">Rs
+                        12,000</button>
+                    <button class="cart" onclick="addCart('Geneva Couple Set')">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="watch-card">
+                <div class="watch-image-2">
+                    <img src="https://static.markaz.app/pakistan/products/2131-284-708631-product-2.webp"
+                        alt="Alberto Executive Duo">
+                </div>
+                <h2>Alberto Executive Duo</h2>
+                <p>Signature steel dial pair for couples.</p>
+                <div class="buttons">
+                    <button class="price"
+                        onclick="openDetails('Alberto Executive Duo', 'Rs 66,000', 'Sapphire glass, waterproof, 2 years warranty.')">Rs
+                        66,000</button>
+                    <button class="cart" onclick="addCart('Alberto Executive Duo')">Add to Cart</button>
+                </div>
+            </div>
+
+        </div>
+        
+<!-- Smart Watches  -->
+        <h1 class="section-heading" id="smart">Smart Watches</h1>
+
+        <div class="watch-container-2">
+
+            <div class="watch-card">
+                <div class="watch-image-2">
+                    <img src="https://dynsol.pk/cdn/shop/files/ronin-r-013-luxe-smart-watch-amoled-bluetooth_533x.webp?v=1787779240"
+                        alt="Ronin R-013 Luxe">
+                </div>
+                <h2>Ronin R-013 Luxe</h2>
+                <p>AMOLED display with Bluetooth calling.</p>
+                <div class="buttons">
+                    <button class="price"
+                        onclick="openDetails('Ronin R-013 Luxe', 'Rs 120,000', 'Always-on AMOLED screen, metallic strap, IP68 waterproof.')">Rs
+                        120,000</button>
+                    <button class="cart" onclick="addCart('Ronin R-013 Luxe')">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="watch-card">
+                <div class="watch-image-2">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRybEcSiqkUKXJgve3My7qG7ZbZIpS5Zsiw0MQRLnGXyoIV8yOzRwwVwlA&s=10"
+                        alt="Apple Ultra Gold">
+                </div>
+                <h2>Apple Ultra Gold</h2>
+                <p>Titanium smart watch with GPS.</p>
+                <div class="buttons">
+                    <button class="price"
+                        onclick="openDetails('Apple Ultra Gold', 'Rs 77,000', 'Retina display, heart & SpO2 sensor, 100m waterproof.')">Rs
+                        77,000</button>
+                    <button class="cart" onclick="addCart('Apple Ultra Gold')">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="watch-card">
+                <div class="watch-image-2">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEpUjvpWdPwPvQx9lpw-ZXbRpLgsmQVGMO1XiVjsgV9tcubiE3ADLpZ8UY&s=10"
+                        alt="Galaxy Watch Pro">
+                </div>
+                <h2>Galaxy Watch Pro</h2>
+                <p>Round AMOLED fitness smart watch.</p>
+                <div class="buttons">
+                    <button class="price"
+                        onclick="openDetails('Galaxy Watch Pro', 'Rs 20,000', 'Sleep tracking, 100+ sports modes, wireless charging.')">Rs
+                        20,000</button>
+                    <button class="cart" onclick="addCart('Galaxy Watch Pro')">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="watch-card">
+                <div class="watch-image-2">
+                    <img src="https://zerolifestyle.co/cdn/shop/files/Starlight_1.webp?v=1725950518&width=2229"
+                        alt="Zero Starlight">
+                </div>
+                <h2>Zero Starlight</h2>
+                <p>Champagne gold alloy smart watch.</p>
+                <div class="buttons">
+                    <button class="price"
+                        onclick="openDetails('Zero Starlight', 'Rs 35,000', '7-day battery life, Bluetooth calling, 1 year warranty.')">Rs
+                        35,000</button>
+                    <button class="cart" onclick="addCart('Zero Starlight')">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="watch-card">
+                <div class="watch-image-2">
+                    <img src="https://zerolifestyle.co/cdn/shop/files/RoseGold_1.webp?v=1725950101&width=2215"
+                        alt="Zero RoseGold">
+                </div>
+                <h2>Zero RoseGold</h2>
+                <p>Rose gold mesh strap smart watch.</p>
+                <div class="buttons">
+                    <button class="price"
+                        onclick="openDetails('Zero RoseGold', 'Rs 65,000', 'HD retina screen, voice assistant, IP68 waterproof.')">Rs
+                        65,000</button>
+                    <button class="cart" onclick="addCart('Zero RoseGold')">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="watch-card">
+                <div class="watch-image-2">
+                    <img src="https://media.naheed.pk/catalog/product/cache/5b60342678483054dc65fbcc09a9248e/1/2/1278071-1.jpg"
+                        alt="Amazfit GTR">
+                </div>
+                <h2>Amazfit GTR</h2>
+                <p>Classic leather smart fitness watch.</p>
+                <div class="buttons">
+                    <button class="price"
+                        onclick="openDetails('Amazfit GTR', 'Rs 25,000', '14-day battery backup, built-in GPS, heart rate monitor.')">Rs
+                        25,000</button>
+                    <button class="cart" onclick="addCart('Amazfit GTR')">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="watch-card">
+                <div class="watch-image-2">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAC-xdFpP4I2-nk3zQ4U7oGXewHYA9W143OuDTt-hh2avNwjLvRHZmk3s&s=10"
+                        alt="Huawei GT Smart">
+                </div>
+                <h2>Huawei GT Smart</h2>
+                <p>Stainless steel smart chronograph.</p>
+                <div class="buttons">
+                    <button class="price"
+                        onclick="openDetails('Huawei GT Smart', 'Rs 15,000', 'AMOLED display, Bluetooth calls, 1 year warranty.')">Rs
+                        15,000</button>
+                    <button class="cart" onclick="addCart('Huawei GT Smart')">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="watch-card">
+                <div class="watch-image-2">
+                    <img src="https://hyperzone.pk/wp-content/uploads/2024/09/001.jpg" alt="Hyper Chrono Smart">
+                </div>
+                <h2>Hyper Chrono Smart</h2>
+                <p>Sporty black silicon smart watch.</p>
+                <div class="buttons">
+                    <button class="price"
+                        onclick="openDetails('Hyper Chrono Smart', 'Rs 30,000', 'Waterproof IP67, step counter, notifications.')">Rs
+                        30,000</button>
+                    <button class="cart" onclick="addCart('Hyper Chrono Smart')">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="watch-card">
+                <div class="watch-image-2">
+                    <img src="https://www.saddar.com.pk/_next/image?url=https%3A%2F%2Fudhaar-uploads-aws.s3-ap-southeast-1.amazonaws.com%2F19795bfc-0105-452b-b117-5d43d25b9b33.webp&w=3840&q=75"
+                        alt="Saddar Luxe Smart">
+                </div>
+                <h2>Saddar Luxe Smart</h2>
+                <p>Dual strap smart calling watch.</p>
+                <div class="buttons">
+                    <button class="price"
+                        onclick="openDetails('Saddar Luxe Smart', 'Rs 40,000', 'Includes steel and silicon straps, wireless charger.')">Rs
+                        40,000</button>
+                    <button class="cart" onclick="addCart('Saddar Luxe Smart')">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="watch-card">
+                <div class="watch-image-2">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKZ_N3ktruAWkI5-wvzWu4ps5I5MzQonvc0uICRWPMWsEoj-TcAvFSMxI&s=10"
+                        alt="Tissot Touch Smart">
+                </div>
+                <h2>Tissot Touch Smart</h2>
+                <p>Hybrid analog-digital smart watch.</p>
+                <div class="buttons">
+                    <button class="price"
+                        onclick="openDetails('Tissot Touch Smart', 'Rs 50,000', 'Touch sapphire crystal, altimeter, compass.')">Rs
+                        50,000</button>
+                    <button class="cart" onclick="addCart('Tissot Touch Smart')">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="watch-card">
+                <div class="watch-image-2">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeoYRbkjDLgsUoECmkVdYjhsSylumUF6aoJH8Jv870Ag&s"
+                        alt="Fossil Gen Smart">
+                </div>
+                <h2>Fossil Gen Smart</h2>
+                <p>Classic round bezel WearOS watch.</p>
+                <div class="buttons">
+                    <button class="price"
+                        onclick="openDetails('Fossil Gen Smart', 'Rs 32,000', 'Fast charging, heart rate & fitness tracking.')">Rs
+                        32,000</button>
+                    <button class="cart" onclick="addCart('Fossil Gen Smart')">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="watch-card">
+                <div class="watch-image-2">
+                    <img src="https://www.dablew.pk/images/product_gallery/md_dablew-image-3234.jpg"
+                        alt="Dablew Pro Smart">
+                </div>
+                <h2>Dablew Pro Smart</h2>
+                <p>Rugged outdoor smart fitness watch.</p>
+                <div class="buttons">
+                    <button class="price"
+                        onclick="openDetails('Dablew Pro Smart', 'Rs 10,000', 'Shockproof case, 10-day battery backup.')">Rs
+                        10,000</button>
+                    <button class="cart" onclick="addCart('Dablew Pro Smart')">Add to Cart</button>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Sports Watches -->
+        <h1 class="section-heading" id="sports">Sports Watches</h1>
+
+        <div class="watch-container-2">
+
+            <div class="watch-card">
+                <div class="watch-image-2">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZscYB72RLKE6BJy1gNYAWE3rqZDbtVZFjGg4DK1tkD-YU5GuMZVlg03tm&s=10"
+                        alt="Tag Heuer Sport">
+                </div>
+                <h2>Tag Heuer Sport</h2>
+                <p>Racing tachymeter steel chronograph.</p>
+                <div class="buttons">
+                    <button class="price"
+                        onclick="openDetails('Tag Heuer Sport', 'Rs 190,000', 'Swiss quartz chronograph, 200m waterproof, 3 years warranty.')">Rs
+                        190,000</button>
+                    <button class="cart" onclick="addCart('Tag Heuer Sport')">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="watch-card">
+                <div class="watch-image-2">
+                    <img src="https://timequest.pk/cdn/shop/files/12_6b01f8c9-ef60-4d46-b24c-4f31d980d527.png?v=1790319451&width=533"
+                        alt="Casio Edifice Sport">
+                </div>
+                <h2>Casio Edifice Sport</h2>
+                <p>Heavy-duty stainless steel sports watch.</p>
+                <div class="buttons">
+                    <button class="price"
+                        onclick="openDetails('Casio Edifice Sport', 'Rs 160,000', '100m water resistance, stopwatch, date display.')">Rs
+                        160,000</button>
+                    <button class="cart" onclick="addCart('Casio Edifice Sport')">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="watch-card">
+                <div class="watch-image-2">
+                    <img src="https://static-01.daraz.pk/p/51ada97015ffbf889ee7c99c3ac753ba.jpg" alt="G-Shock Rugged">
+                </div>
+                <h2>G-Shock Rugged</h2>
+                <p>Shock-resistant outdoor adventure watch.</p>
+                <div class="buttons">
+                    <button class="price"
+                        onclick="openDetails('G-Shock Rugged', 'Rs 85,000', 'Mud & shock resistant, LED light, 200m waterproof.')">Rs
+                        85,000</button>
+                    <button class="cart" onclick="addCart('G-Shock Rugged')">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="watch-card">
+                <div class="watch-image-2">
+                    <img src="https://zerolifestyle.co/cdn/shop/files/PSD01_02.webp?v=1742630454&width=2835"
+                        alt="Zero Nitro Sport">
+                </div>
+                <h2>Zero Nitro Sport</h2>
+                <p>Lightweight silicon runner watch.</p>
+                <div class="buttons">
+                    <button class="price"
+                        onclick="openDetails('Zero Nitro Sport', 'Rs 110,000', 'Multi-sport tracker, IP68 waterproof, 1 year warranty.')">Rs
+                        110,000</button>
+                    <button class="cart" onclick="addCart('Zero Nitro Sport')">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="watch-card">
+                <div class="watch-image-2">
+                    <img src="https://skmei.com.pk/cdn/shop/files/b9b88bd7-2438-8.jpg?v=1775814540&width=1600"
+                        alt="Skmei Digital Pro">
+                </div>
+                <h2>Skmei Digital Pro</h2>
+                <p>Digital stopwatch and alarm sport watch.</p>
+                <div class="buttons">
+                    <button class="price"
+                        onclick="openDetails('Skmei Digital Pro', 'Rs 130,000', 'EL backlight, 50m waterproof, shockproof resin.')">Rs
+                        130,000</button>
+                    <button class="cart" onclick="addCart('Skmei Digital Pro')">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="watch-card">
+                <div class="watch-image-2">
+                    <img src="https://www.arzaan.pk/cdn/shop/files/911147937-1902877314_d5e8af6c-e34e-43d3-ab7e-df599611aa1b_900x.jpg?v=1719344595"
+                        alt="Naviforce Chrono">
+                </div>
+                <h2>Naviforce Chrono</h2>
+                <p>Dual-time military style sport watch.</p>
+                <div class="buttons">
+                    <button class="price"
+                        onclick="openDetails('Naviforce Chrono', 'Rs 90,000', 'Analog + digital display, luminous hands.')">Rs
+                        90,000</button>
+                    <button class="cart" onclick="addCart('Naviforce Chrono')">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="watch-card">
+                <div class="watch-image-2">
+                    <img src="https://www.garmin.pk/images/product_gallery/md_1642678367_1.jpg" alt="Garmin Fenix GPS">
+                </div>
+                <h2>Garmin Fenix GPS</h2>
+                <p>Multisport GPS navigation watch.</p>
+                <div class="buttons">
+                    <button class="price"
+                        onclick="openDetails('Garmin Fenix GPS', 'Rs 100,000', 'Built-in GPS maps, altimeter, 100m waterproof.')">Rs
+                        100,000</button>
+                    <button class="cart" onclick="addCart('Garmin Fenix GPS')">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="watch-card">
+                <div class="watch-image-2">
+                    <img src="https://aiksow.pk/wp-content/uploads/2023/09/LIGE-Watches-For-Men-FOXBOX-Luxury-Brand-Sport-Wristwatch-Waterproof-Military-Quartz-Digital-Clock-Men-Watch-8.jpg_640x640-8.jpg"
+                        alt="Lige Military Sport">
+                </div>
+                <h2>Lige Military Sport</h2>
+                <p>Tactical waterproof sports chronograph.</p>
+                <div class="buttons">
+                    <button class="price"
+                        onclick="openDetails('Lige Military Sport', 'Rs 180,000', 'Shockproof metal bezel, Japanese quartz.')">Rs
+                        180,000</button>
+                    <button class="cart" onclick="addCart('Lige Military Sport')">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="watch-card">
+                <div class="watch-image-2">
+                    <img src="https://watchcentre.pk/wp-content/uploads/2022/08/skmei-1712-black-white.jpg"
+                        alt="Skmei 1712 Runner">
+                </div>
+                <h2>Skmei 1712 Runner</h2>
+                <p>Ultra-lightweight gym and running watch.</p>
+                <div class="buttons">
+                    <button class="price"
+                        onclick="openDetails('Skmei 1712 Runner', 'Rs 40,000', 'Countdown timer, stopwatch, 50m waterproof.')">Rs
+                        40,000</button>
+                    <button class="cart" onclick="addCart('Skmei 1712 Runner')">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="watch-card">
+                <div class="watch-image-2">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6NuPJlBaJPQW4cxLq0iYXn0I-RUmHdng8WlB1nQDVRWVH3n-BGEiPSZnR&s=10"
+                        alt="Seiko Prospex Diver">
+                </div>
+                <h2>Seiko Prospex Diver</h2>
+                <p>200m professional scuba diving watch.</p>
+                <div class="buttons">
+                    <button class="price"
+                        onclick="openDetails('Seiko Prospex Diver', 'Rs 80,000', 'Automatic diver movement, rotating bezel.')">Rs
+                        80,000</button>
+                    <button class="cart" onclick="addCart('Seiko Prospex Diver')">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="watch-card">
+                <div class="watch-image-2">
+                    <img src="https://static.markaz.app/pakistan/products/87-132-653886-product-1.webp"
+                        alt="Curren Sport Steel">
+                </div>
+                <h2>Curren Sport Steel</h2>
+                <p>Blue dial stainless steel sport watch.</p>
+                <div class="buttons">
+                    <button class="price"
+                        onclick="openDetails('Curren Sport Steel', 'Rs 140,000', 'Scratch-resistant mineral glass, date window.')">Rs
+                        140,000</button>
+                    <button class="cart" onclick="addCart('Curren Sport Steel')">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="watch-card">
+                <div class="watch-image-2">
+                    <img src="https://cmwatches.pk/wp-content/uploads/2026/10/1-26.jpg" alt="Omega Seamaster Sport">
+                </div>
+                <h2>Omega Seamaster Sport</h2>
+                <p>300m master chronometer sports watch.</p>
+                <div class="buttons">
+                    <button class="price"
+                        onclick="openDetails('Omega Seamaster Sport', 'Rs 160,000', 'Ceramic dial, helium escape valve, 5 years warranty.')">Rs
+                        160,000</button>
+                    <button class="cart" onclick="addCart('Omega Seamaster Sport')">Add to Cart</button>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Technology Section -->
+        <section class="info-section" id="technology">
+            <h1 class="section-heading">Watch Technology</h1>
+
+            <div class="showcase-video-box">
+                <video class="showcase-video" autoplay muted loop playsinline>
+                    <source src="../video/technology.mp4" type="video/mp4">
+                </video>
+            </div>
+
+            <div class="info-grid">
+                <div class="info-box">
+                    <h3>Automatic Movement</h3>
+                    <p>Powered by the natural motion of your wrist with Swiss mechanical gears—no battery needed.</p>
+                </div>
+                <div class="info-box">
+                    <h3>Citizen Eco-Drive</h3>
+                    <p>Converts natural sunlight and indoor light into energy so your watch never stops.</p>
+                </div>
+                <div class="info-box">
+                    <h3>Sapphire Glass</h3>
+                    <p>Scratch-resistant crystal glass that keeps the watch dial clear for years.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section class="info-section" id="gallery">
+            <h1 class="section-heading">Watch Gallery</h1>
+            <div class="gallery-grid">
+                <img src="https://gharyal.com/cdn/shop/collections/image_2336.png?v=1745224999" alt="Gallery 1">
+                <img src="https://media.gq.com/photos/67bcdda36a1ad098ae781034/2:3/w_2756,h_4134,c_limit/RO_26674SG-OO-1320SG-01_Still_Life_03_4x5.jpg"
+                    alt="Gallery 2">
+                <img src="https://media.gqmiddleeast.com/photos/6af409445cfbaae9aff14893/master/w_1600%2Cc_limit/Milles.jpg"
+                    alt="Gallery 3">
+                <img src="https://assets.theluxuryhut.com/2025/03/Audemars_Piguet_Royal_Oak_Offshore-Update_44071-bb2.jpg"
+                    alt="Gallery 4">
+            </div>
+        </section>
+
+        <!-- About Us & Store Locator -->
+        <section class="info-section" id="about">
+            <h1 class="section-heading">About Us & Stores</h1>
+            <div class="info-grid">
+                <div class="info-box">
+                    <h3>About Alberto Clocks</h3>
+                    <p>Alberto Watch Company is a full-service watch retail, repair, and appraisal store offering luxury
+                        timepieces from Rolex, Citizen Eco-Drive, Bulova, and Michael Kors.</p>
+                </div>
+                <div class="info-box" id="stores">
+                    <h3>Store Locator</h3>
+                    <p><strong>Karachi Store:</strong> Zamzama Boulevard, DHA Phase 5, Karachi.</p>
+                    <p><strong>Lahore Store:</strong> MM Alam Road, Gulberg III, Lahore.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Us Section -->
+        <section class="contact-section" id="contact">
+            <h1 class="section-heading">Contact Us</h1>
+            <p class="contact-description">Have a question about our watches? Get in touch with us.</p>
+
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h2>Get In Touch</h2>
+                    <p><strong>Address:</strong> DHA Phase 5, Karachi, Pakistan</p>
+                    <p><strong>Email:</strong> info@albertoclocks.com</p>
+                    <p><strong>Phone:</strong> +92 300 1234567</p>
+                </div>
+
+                <div class="contact-form">
+                    <h2>Send Us a Message</h2>
+                    <form>
+                        <input type="text" placeholder="Your Name" required>
+                        <input type="email" placeholder="Your Email" required>
+                        <input type="text" placeholder="Subject" required>
+                        <textarea placeholder="Your Message" rows="5" required></textarea>
+                        <button type="button" onclick="sendMessage()">Send Message</button>
+                        <p id="message"></p>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer" id="sitemap">
+        <div class="footer-container">
+            <div class="footer-box">
+                <h2>ALBERTO</h2>
+                <p class="footer-logo">CLOCKS</p>
+                <p>Discover timeless elegance with our premium collection of watches.</p>
+            </div>
+
+            <div class="footer-box">
+                <h3>Sitemap</h3>
+                <a href="#home">Home</a>
+                <a href="#luxury">Luxury Watches</a>
+                <a href="#vintage">Vintage Watches</a>
+                <a href="#technology">Technology</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#about">About Us</a>
+                <a href="#contact">Contact Us</a>
+            </div>
+
+            <div class="footer-box">
+                <h3>Collections</h3>
+                <a href="#luxury">Luxury Watches</a>
+                <a href="#vintage">Vintage Watches</a>
+                <a href="#couple">Couple Watches</a>
+                <a href="#smart">Smart Watches</a>
+                <a href="#sports">Sports Watches</a>
+            </div>
+
+            <div class="footer-box">
+                <h3>Support</h3>
+                <a href="javascript:void(0)" onclick="openPriceList()">Full Price List</a>
+                <a href="#stores">Store Locator</a>
+                <p>Email: info@albertoclocks.com</p>
+                <p>Phone: +92 300 1234567</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 ALBERTO CLOCKS. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Bottom Live Ticker -->
+    <div class="bottom-ticker">
+        <p id="live-ticker">Loading date, time and location...</p>
+    </div>
+
+    <!-- Watch Details Popup -->
+    <div class="popup-bg" id="details-popup">
+        <div class="popup-box">
+            <span class="popup-close" onclick="closeDetails()">×</span>
+            <h2 id="popup-title">Watch Name</h2>
+            <h3 id="popup-price">Rs 0</h3>
+            <p id="popup-desc">Watch details here.</p>
+            <button class="cart" onclick="closeDetails()">Close</button>
+        </div>
+    </div>
+
+    <!-- Full Price List Popup -->
+    <div class="popup-bg" id="pricelist-popup">
+        <div class="popup-box">
+            <span class="popup-close" onclick="closePriceList()">×</span>
+            <h2>Alberto Clocks - Price List</h2>
+            <table class="price-table">
+                <tr>
+                    <th>Watch Name</th>
+                    <th>Category</th>
+                    <th>Price</th>
+                </tr>
+                <tr>
+                    <td>Rolex Gold</td>
+                    <td>Luxury</td>
+                    <td>Rs 130,000</td>
+                </tr>
+                <tr>
+                    <td>Royal Oak Gold</td>
+                    <td>Luxury</td>
+                    <td>Rs 160,000</td>
+                </tr>
+                <tr>
+                    <td>Milles Skeleton</td>
+                    <td>Luxury</td>
+                    <td>Rs 265,000</td>
+                </tr>
+                <tr>
+                    <td>Bulova 1968</td>
+                    <td>Vintage</td>
+                    <td>Rs 65,000</td>
+                </tr>
+                <tr>
+                    <td>Citizen Eco-Drive</td>
+                    <td>Vintage</td>
+                    <td>Rs 85,000</td>
+                </tr>
+                <tr>
+                    <td>Black Chain Couple</td>
+                    <td>Couple</td>
+                    <td>Rs 10,000</td>
+                </tr>
+                <tr>
+                    <td>Luxury Diamond Duo</td>
+                    <td>Couple</td>
+                    <td>Rs 125,000</td>
+                </tr>
+                <tr>
+                    <td>Ronin R-013 Luxe</td>
+                    <td>Smart</td>
+                    <td>Rs 120,000</td>
+                </tr>
+                <tr>
+                    <td>Zero Starlight</td>
+                    <td>Smart</td>
+                    <td>Rs 35,000</td>
+                </tr>
+                <tr>
+                    <td>Tag Heuer Sport</td>
+                    <td>Sports</td>
+                    <td>Rs 190,000</td>
+                </tr>
+                <tr>
+                    <td>Garmin Fenix GPS</td>
+                    <td>Sports</td>
+                    <td>Rs 100,000</td>
+                </tr>
+            </table>
+        </div>
+    </div>
+
+    <script src="../Javascript/script.js"></script>
+    <script src="../Javascript/cart.js"></script>
+</body>
+
+</html>
